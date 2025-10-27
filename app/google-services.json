@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "870391326367",
+    "project_id": "foodkart-3",
+    "storage_bucket": "foodkart-3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:870391326367:android:b9ec040bbfa2345859a4aa",
+        "android_client_info": {
+          "package_name": "com.example.foodkart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQSwuqgLpdC6f9S0ozBuwPERizTnZXzEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
